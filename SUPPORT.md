@@ -18,7 +18,7 @@ Your local course data stays on that device until you remove it. To remove a not
 
 Optional reading links open OpenStax or the World Health Organization in your browser. Those sites have their own privacy practices. The app does not attach your learning data to the links. Apple manages the App Store, TestFlight and system diagnostics under its own policies.
 
-If you email support, the developer uses your email address and the information you choose to send to answer your request. You can request deletion using the email below. Please leave sensitive information out of support messages.
+If you email support, the developer uses your email address and the information you choose to send to answer your request. You can ask the developer to delete that correspondence through the App support link below. Please leave sensitive information out of support messages.
 
 ## Support
 
